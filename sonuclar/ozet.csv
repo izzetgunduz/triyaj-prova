@@ -1,0 +1,2 @@
+model,istem,gecerli_json_%,kategori_%,aciliyet_%,aciliyet_±1_%,durum_%,kisi_sayisi_%,mahalle_%,tam_dogru_%,kritik_yakalama_%,ort_sure_sn
+gemma4:e2b,uzun,96.7,83.3,66.7,93.3,93.3,90.0,83.3,46.7,90.0,0.33
