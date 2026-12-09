@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Proje özel
+.env
+*.gguf
+*.safetensors
+outputs/
